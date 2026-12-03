@@ -1,0 +1,765 @@
+{
+  "id": "it",
+  "siteName": "나두 신호등 · IT리뷰",
+  "siteShort": "IT리뷰 신호등",
+  "siteUrl": "https://nadoo-traffic-it.vercel.app",
+  "counterNamespace": "nadoo-traffic-it",
+  "topicKo": "자동차",
+  "tagline": "IT·스마트폰 리뷰 유튜브를 AI가 읽고 정리하는 영상 요약 매체",
+  "description": "스마트폰·노트북·태블릿·이어폰 리뷰 유튜브를 AI가 기사 형식으로 요약하고, 초록(볼 만함)·노랑(요약으로 충분)·빨강(건너뛰어도 됨) 신호등으로 판정해 드려요.",
+  "seoKeywords": [
+    "IT 리뷰 요약",
+    "스마트폰 리뷰",
+    "갤럭시 리뷰",
+    "아이폰 리뷰",
+    "노트북 리뷰",
+    "테크 리뷰",
+    "나두"
+  ],
+  "tagLabel": "제품",
+  "tagHint": "제품 이름 (예: 갤럭시 S26, 아이폰 17 프로, 맥북 에어, 에어팟 프로 3)",
+  "promptTopic": "IT 기기 리뷰(스마트폰, 노트북·PC, 태블릿, 스마트워치, 이어폰·음향, 비교·추천)",
+  "searchQueries": [],
+  "limits": {
+    "lookbackHours": 72,
+    "minViews": 300,
+    "maxPerRun": 5,
+    "dailyCap": 50,
+    "videoFallbackPerRun": 2,
+    "videoFallbackPerDay": 13,
+    "videoMaxMinutes": 60,
+    "videoClipSeconds": 300,
+    "transcriptMaxChars": 30000,
+    "retentionDays": 30,
+    "maxItems": 3000,
+    "chunkSize": 40,
+    "rewritePerRun": 10,
+    "briefingHourKST": 21,
+    "briefingKeep": 90
+  },
+  "channels": [
+    {
+      "id": "UCMiJRAwDNSNzuYeN2uWa0pA",
+      "name": "Mrwhosetheboss",
+      "lang": "en"
+    },
+    {
+      "id": "UCBJycsmduvYEL83R_U4JriQ",
+      "name": "Marques Brownlee",
+      "lang": "en"
+    },
+    {
+      "id": "UCWFKCr40YwOZQx8FHU_ZqqQ",
+      "name": "JerryRigEverything",
+      "lang": "en"
+    },
+    {
+      "id": "UCey_c7U86mJGz1VJWH5CYPA",
+      "name": "iJustine",
+      "lang": "en"
+    },
+    {
+      "id": "UCVYamHliCI9rw1tHR1xbkfw",
+      "name": "Dave2D",
+      "lang": "en"
+    },
+    {
+      "id": "UCgyqtNWZmIxTx3b6OxTSALw",
+      "name": "Android Authority",
+      "lang": "en"
+    },
+    {
+      "id": "UCdUcjkyZtf-1WJyPPiETF1g",
+      "name": "ITSub잇섭",
+      "lang": "ko"
+    },
+    {
+      "id": "UCbLq9tsbo8peV22VxbDAfXA",
+      "name": "GSMArena Official",
+      "lang": "en"
+    },
+    {
+      "id": "UCEeH57P89hPQ1Sp2TavfICA",
+      "name": "Parker Burton",
+      "lang": "en"
+    },
+    {
+      "id": "UCpZy-Hfqcxf-R7nQzlv9Bvw",
+      "name": "Brandon Butch",
+      "lang": "en"
+    },
+    {
+      "id": "UCVLN0tY51ewH44wUtx3YZTA",
+      "name": "Tech Spurt",
+      "lang": "en"
+    },
+    {
+      "id": "UCSOpcUkE-is7u7c4AkLgqTw",
+      "name": "MrMobile [Michael Fisher]",
+      "lang": "en"
+    },
+    {
+      "id": "UCJTmYzrlVk_GpnwJH5wYNwQ",
+      "name": "MR엠알",
+      "lang": "ko"
+    },
+    {
+      "id": "UCiTGSmGgJtKTcjEvDk_zRhw",
+      "name": "귀곰",
+      "lang": "ko"
+    },
+    {
+      "id": "UCFX6adXoyQKxft933NB3rmA",
+      "name": "테크몽 Techmong",
+      "lang": "ko"
+    },
+    {
+      "id": "UCVlMUh4WsDQvOxCJJXmWwdw",
+      "name": "Matthew Moniz",
+      "lang": "en"
+    },
+    {
+      "id": "UCWsEZ9v1KC8b5VYjYbEewJA",
+      "name": "Nick Ackerman",
+      "lang": "en"
+    },
+    {
+      "id": "UCB11SAf7WSN4GrCquKoOHrw",
+      "name": "주연 ZUYONI",
+      "lang": "ko"
+    },
+    {
+      "id": "UC_0oo0GPlDUU88ubLDnJkSQ",
+      "name": "UNDERkg",
+      "lang": "en"
+    },
+    {
+      "id": "UCa8g_5cRhATCMNMI7xlLJzQ",
+      "name": "Sulit Tech Reviews",
+      "lang": "en"
+    },
+    {
+      "id": "UC2Rzju32yQPkQ7oIhmeuLwg",
+      "name": "Jarrod'sTech",
+      "lang": "en"
+    },
+    {
+      "id": "UCX0Qk4QtPOlEwBmsbIG4vOg",
+      "name": "리뷰야놀자",
+      "lang": "ko"
+    },
+    {
+      "id": "UCyRoynZRY026vew0Ix41bhw",
+      "name": "리뷰띠",
+      "lang": "ko"
+    },
+    {
+      "id": "UCGtY9qyrQqqPlkNqAwccjNQ",
+      "name": "리뷰하는 회사원",
+      "lang": "ko"
+    },
+    {
+      "id": "UC8jkbVLPvztz8TuE98OYo8Q",
+      "name": "fpt.",
+      "lang": "en"
+    },
+    {
+      "id": "UC6OICk-ceplUJf4sCN3DMnQ",
+      "name": "Tyler Stalman",
+      "lang": "en"
+    },
+    {
+      "id": "UCHKnV3AVMyRhb00s8si1QTQ",
+      "name": "Versus",
+      "lang": "en"
+    },
+    {
+      "id": "UC1hiI8TEoA0db5HhU4gbsUg",
+      "name": "MobileReviewsEh",
+      "lang": "en"
+    },
+    {
+      "id": "UCqh8w-GY6v0vgwIn_iWt87A",
+      "name": "Andrew Marc David",
+      "lang": "en"
+    },
+    {
+      "id": "UCZR4ioZxU0e18LzT7UKMdSw",
+      "name": "Mandy's iPhone",
+      "lang": "en"
+    },
+    {
+      "id": "UCLQRqg8_LMGsSR-n2RzGGSg",
+      "name": "러빗아토 - Luv IT ATO",
+      "lang": "ko"
+    },
+    {
+      "id": "UCtHm9ai5zSb-yfRnnUBopAg",
+      "name": "Just Josh",
+      "lang": "en"
+    },
+    {
+      "id": "UCVIZWeFmvOhCjJy4tZqertw",
+      "name": "최마태의 POST IT",
+      "lang": "ko"
+    },
+    {
+      "id": "UCZTjbqrV3s1zIWfEqliBhYA",
+      "name": "방구석 리뷰룸",
+      "lang": "ko"
+    },
+    {
+      "id": "UCfhoSF7_wcbl8utwiZlAs5Q",
+      "name": "곰도리뷰",
+      "lang": "ko"
+    },
+    {
+      "id": "UCWELVAfgzwhHVkQGdlcuIwg",
+      "name": "티노",
+      "lang": "ko"
+    },
+    {
+      "id": "UCk3bmbMO_M8qrpCFHTU__AA",
+      "name": "Producer dk",
+      "lang": "en"
+    },
+    {
+      "id": "UClVd_-HFVUm1KGsXa8FvUFQ",
+      "name": "리뷰머신",
+      "lang": "ko"
+    },
+    {
+      "id": "UCZ2dl-v9HQLLr9n4igZBZJw",
+      "name": "Martin",
+      "lang": "en"
+    },
+    {
+      "id": "UCBKhdILeDie8iLkap216g7g",
+      "name": "In Depth Tech Reviews",
+      "lang": "en"
+    },
+    {
+      "id": "UCNjdEsQSWDgNcvYueavebFQ",
+      "name": "합리적 소비 3분테크",
+      "lang": "ko"
+    },
+    {
+      "id": "UCtzYIHUlZbT1d4v3U-uIyEQ",
+      "name": "게임장비리뷰 겜용이",
+      "lang": "ko"
+    },
+    {
+      "id": "UCi_9bpEsaAiVTGaqshUnddg",
+      "name": "LAPTOP AZ",
+      "lang": "en"
+    },
+    {
+      "id": "UCqWBDPCLCgMMDo47dAHyihw",
+      "name": "영디비 0DiBi",
+      "lang": "ko"
+    },
+    {
+      "id": "UCYtXIByqx4zRUh3tcAN_6dg",
+      "name": "힉스 HICS",
+      "lang": "ko"
+    },
+    {
+      "id": "UCLJVJoj_SeZBs34w6V-etPg",
+      "name": "JN테크리뷰",
+      "lang": "ko"
+    },
+    {
+      "id": "UCLEQHXhZlU2m6Kan6o4JlAA",
+      "name": "아레지나 테크리뷰",
+      "lang": "ko"
+    },
+    {
+      "id": "UCdkQNUadD5lhHByGJJmnuog",
+      "name": "웅교리뷰",
+      "lang": "ko"
+    },
+    {
+      "id": "UCVljIlKsCuGo55nqksB67DQ",
+      "name": "쉰소리뷰",
+      "lang": "ko"
+    },
+    {
+      "id": "UCNCvmV0bGnirolBG0snGmwQ",
+      "name": "리뷰하는 펭귄 '리펭'",
+      "lang": "ko"
+    },
+    {
+      "id": "UCkN1_8KJ9HDkCGVmaddHKPg",
+      "name": "Smartphone Review Hub",
+      "lang": "en"
+    },
+    {
+      "id": "UCvFhJjq2S7onUjiVmM4c5Bw",
+      "name": "KEVIN 케빈 - IT리뷰",
+      "lang": "ko"
+    },
+    {
+      "id": "UCFqHmLB5eiW7nSXk8a2ofZw",
+      "name": "리뷰빌런",
+      "lang": "ko"
+    },
+    {
+      "id": "UCnnRyMpraQ61XwdUnDPIKPQ",
+      "name": "가성비 덕후 만두얏",
+      "lang": "ko"
+    },
+    {
+      "id": "UCFtVwG0NFd6gT3TXfMCU7oA",
+      "name": "Jose Briones - Dumbphone Reviews",
+      "lang": "en"
+    },
+    {
+      "id": "UClXcRTeim6fyVFydKovZaxg",
+      "name": "YC리뷰",
+      "lang": "ko"
+    },
+    {
+      "id": "UCyXHoy5q0TnPF2JO66KNxpA",
+      "name": "샷리뷰",
+      "lang": "ko"
+    },
+    {
+      "id": "UCbGNak-LoApFFBl2oOmNePQ",
+      "name": "별리뷰⭐",
+      "lang": "ko"
+    },
+    {
+      "id": "UCs3b_l7IeeVSPqfW4jPnEDw",
+      "name": "올댓리뷰",
+      "lang": "ko"
+    },
+    {
+      "id": "UC064dPA4xGazo0FhuPNkmiA",
+      "name": "T리뷰",
+      "lang": "ko"
+    },
+    {
+      "id": "UCqFKYPUypreHlPFvXI3rujw",
+      "name": "리뷰남 노치",
+      "lang": "ko"
+    },
+    {
+      "id": "UChsXKqxGnN8Yy7VUACc5Hdw",
+      "name": "나야리뷰",
+      "lang": "ko"
+    },
+    {
+      "id": "UC-PPQNe_dyieyj7FzAi88nQ",
+      "name": "iPhone Life",
+      "lang": "en"
+    },
+    {
+      "id": "UCPC6fuUIewxIM2DK8GRds5w",
+      "name": "리뷰아띠",
+      "lang": "ko"
+    },
+    {
+      "id": "UCN4qktjijBfj1NdTBZrJrSQ",
+      "name": "리뷰맨J",
+      "lang": "ko"
+    },
+    {
+      "id": "UCliIkQ09UZxHHGNN0asCLFA",
+      "name": "잇테크ITech ",
+      "lang": "ko"
+    },
+    {
+      "id": "UCDH2fJVne1K-klgtm4i7K6w",
+      "name": "날것리뷰",
+      "lang": "ko"
+    },
+    {
+      "id": "UCXZbSDCzXb71tT7TWUbOsTw",
+      "name": "몽글리뷰",
+      "lang": "ko"
+    },
+    {
+      "id": "UCcZ7McBJAPWYTgTWr60xBmA",
+      "name": "리뷰it",
+      "lang": "ko"
+    },
+    {
+      "id": "UCT9n5xwba7udiPZr1w4s3gQ",
+      "name": "청년리뷰",
+      "lang": "ko"
+    },
+    {
+      "id": "UChVVIMK5J5XmX6JmiWA_M_w",
+      "name": "포터블웨이브 Portable Wave",
+      "lang": "ko"
+    }
+  ],
+  "sections": [
+    {
+      "key": "phone",
+      "label": "스마트폰"
+    },
+    {
+      "key": "pc",
+      "label": "노트북·PC"
+    },
+    {
+      "key": "wearable",
+      "label": "태블릿·웨어러블"
+    },
+    {
+      "key": "audio",
+      "label": "음향"
+    },
+    {
+      "key": "compare",
+      "label": "비교·추천"
+    },
+    {
+      "key": "etc",
+      "label": "기타"
+    }
+  ],
+  "outletKind": "AI 영상 요약 매체",
+  "contactUrl": "https://tinalinkeom.vercel.app/",
+  "monetization": {
+    "_help": "group별 후보 목록. url은 기존 실제 제휴 링크만(nadoo-ads/ads.json). days=노출 요일(KST 0=일).",
+    "coupang": [
+      {
+        "id": "cp-case",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "📱",
+        "title": "새 폰엔 케이스부터",
+        "copy": "리뷰 보고 샀다면 첫날 바로 씌울 케이스를 골라 두세요.",
+        "cta": "쿠팡에서 휴대폰 케이스 보기"
+      },
+      {
+        "id": "cp-film",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "🛡️",
+        "title": "강화유리 필름",
+        "copy": "화면 흠집은 필름 한 장으로 막을 수 있어요.",
+        "cta": "쿠팡에서 보호필름 보기"
+      },
+      {
+        "id": "cp-charger",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "⚡",
+        "title": "고속 충전기",
+        "copy": "새 기기 고속 충전, 맞는 충전기가 있어야 제 속도가 나와요.",
+        "cta": "쿠팡에서 충전기 보기"
+      },
+      {
+        "id": "cp-cable",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "🔌",
+        "title": "USB-C 케이블",
+        "copy": "짧은 것·긴 것 하나씩 있으면 편해요.",
+        "cta": "쿠팡에서 케이블 보기"
+      },
+      {
+        "id": "cp-battery",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "🔋",
+        "title": "보조배터리",
+        "copy": "외출이 긴 날엔 가벼운 보조배터리 하나.",
+        "cta": "쿠팡에서 보조배터리 보기"
+      },
+      {
+        "id": "cp-earbuds",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "🎧",
+        "title": "무선 이어폰",
+        "copy": "리뷰에서 본 음질, 내 귀에 맞는지 가격부터 비교해 보세요.",
+        "cta": "쿠팡에서 무선 이어폰 보기"
+      },
+      {
+        "id": "cp-watchband",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "⌚",
+        "title": "스마트워치 스트랩",
+        "copy": "같은 시계도 스트랩만 바꾸면 새것 같아요.",
+        "cta": "쿠팡에서 워치 스트랩 보기"
+      },
+      {
+        "id": "cp-pouch",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "💼",
+        "title": "노트북 파우치",
+        "copy": "들고 다니는 노트북은 얇은 파우치로 지켜 주세요.",
+        "cta": "쿠팡에서 노트북 파우치 보기"
+      },
+      {
+        "id": "cp-stand",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "💻",
+        "title": "노트북 거치대",
+        "copy": "화면을 눈높이로 올리면 목이 한결 편해요.",
+        "cta": "쿠팡에서 노트북 거치대 보기"
+      },
+      {
+        "id": "cp-wireless",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "🌀",
+        "title": "무선 충전기",
+        "copy": "책상 위에 올려만 두면 충전돼요.",
+        "cta": "쿠팡에서 무선 충전기 보기"
+      },
+      {
+        "id": "cp-ssd",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "💾",
+        "title": "외장 SSD",
+        "copy": "사진·영상이 많다면 빠른 외장 SSD로 백업해 두세요.",
+        "cta": "쿠팡에서 외장 SSD 보기"
+      },
+      {
+        "id": "cp-mouse",
+        "type": "coupang",
+        "url": "https://link.coupang.com/a/hsdzLh1vB6",
+        "emoji": "🖱️",
+        "title": "블루투스 마우스",
+        "copy": "태블릿·노트북 어디든 붙는 가벼운 마우스.",
+        "cta": "쿠팡에서 마우스 보기"
+      }
+    ],
+    "cpa": [],
+    "plan": {
+      "스마트폰": [
+        "coupang"
+      ],
+      "노트북·PC": [
+        "coupang"
+      ],
+      "태블릿·웨어러블": [
+        "coupang"
+      ],
+      "음향": [
+        "coupang"
+      ],
+      "비교·추천": [
+        "coupang"
+      ],
+      "기타": [
+        "coupang"
+      ],
+      "home": [
+        "coupang"
+      ]
+    }
+  },
+  "crossLinks": [
+    {
+      "title": "애플 비교노트",
+      "desc": "아이폰·맥북·아이패드·에어팟 고르는 법",
+      "url": "https://apple-compare-note.vercel.app/"
+    },
+    {
+      "title": "나두 신호등 · AI툴",
+      "desc": "AI 툴 유튜브 신호등",
+      "url": "https://nadoo-traffic-ai.vercel.app/"
+    },
+    {
+      "title": "나두 신호등 · 자동차",
+      "desc": "자동차 유튜브 신호등",
+      "url": "https://nadoo-traffic-car.vercel.app/"
+    },
+    {
+      "title": "나두 Ai",
+      "desc": "AI 도구 30개 사용법·가격·비교",
+      "url": "https://ai-tools-site-liart-one.vercel.app/"
+    }
+  ],
+  "googleSiteVerification": "LglMaYLzS6dacAPQ5ZgZdPgzdtfLbp_1Rk5vh3WNPlM",
+  "homeColumnAds": [
+    {
+      "id": "cp-case",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "새 폰엔 케이스부터",
+      "copy": "리뷰 보고 샀다면 첫날 바로 씌울 케이스를 골라 두세요.",
+      "cta": "쿠팡에서 휴대폰 케이스 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-film",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "강화유리 필름",
+      "copy": "화면 흠집은 필름 한 장으로 막을 수 있어요.",
+      "cta": "쿠팡에서 보호필름 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-charger",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "고속 충전기",
+      "copy": "새 기기 고속 충전, 맞는 충전기가 있어야 제 속도가 나와요.",
+      "cta": "쿠팡에서 충전기 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-cable",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "USB-C 케이블",
+      "copy": "짧은 것·긴 것 하나씩 있으면 편해요.",
+      "cta": "쿠팡에서 케이블 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-battery",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "보조배터리",
+      "copy": "외출이 긴 날엔 가벼운 보조배터리 하나.",
+      "cta": "쿠팡에서 보조배터리 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-earbuds",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "무선 이어폰",
+      "copy": "리뷰에서 본 음질, 내 귀에 맞는지 가격부터 비교해 보세요.",
+      "cta": "쿠팡에서 무선 이어폰 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-watchband",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "스마트워치 스트랩",
+      "copy": "같은 시계도 스트랩만 바꾸면 새것 같아요.",
+      "cta": "쿠팡에서 워치 스트랩 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-pouch",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "노트북 파우치",
+      "copy": "들고 다니는 노트북은 얇은 파우치로 지켜 주세요.",
+      "cta": "쿠팡에서 노트북 파우치 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-stand",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "노트북 거치대",
+      "copy": "화면을 눈높이로 올리면 목이 한결 편해요.",
+      "cta": "쿠팡에서 노트북 거치대 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-wireless",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "무선 충전기",
+      "copy": "책상 위에 올려만 두면 충전돼요.",
+      "cta": "쿠팡에서 무선 충전기 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-ssd",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "외장 SSD",
+      "copy": "사진·영상이 많다면 빠른 외장 SSD로 백업해 두세요.",
+      "cta": "쿠팡에서 외장 SSD 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    },
+    {
+      "id": "cp-mouse",
+      "type": "coupang",
+      "url": "https://link.coupang.com/a/hsdzLh1vB6",
+      "title": "블루투스 마우스",
+      "copy": "태블릿·노트북 어디든 붙는 가벼운 마우스.",
+      "cta": "쿠팡에서 마우스 보기",
+      "disclosure": "이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+      "source": "쿠팡 파트너스"
+    }
+  ],
+  "topicName": "IT 리뷰",
+  "network": [
+    {
+      "id": "car",
+      "label": "자동차",
+      "url": "https://nadoo-traffic-car.vercel.app/"
+    },
+    {
+      "id": "ai",
+      "label": "AI툴",
+      "url": "https://nadoo-traffic-ai.vercel.app/"
+    },
+    {
+      "id": "realestate",
+      "label": "부동산",
+      "url": "https://nadoo-traffic-realestate.vercel.app/"
+    },
+    {
+      "id": "coin",
+      "label": "코인",
+      "url": "https://nadoo-traffic-coin.vercel.app/"
+    },
+    {
+      "id": "it",
+      "label": "IT리뷰",
+      "url": "https://nadoo-traffic-it.vercel.app/"
+    }
+  ],
+  "headlineRule": "제품 이름 포함",
+  "slugExample": "galaxy-s26-ultra-camera-review",
+  "verdictGreen": "실사용 테스트·배터리·카메라 비교·벤치마크·장단점처럼 구매 판단에 도움 되는 정보",
+  "verdictRed": "낚시 제목, 협찬 제품 홍보 위주, 언박싱만 하고 알맹이 없음, 이미 아는 내용 반복",
+  "aboutGreen": "실사용 테스트·배터리·카메라 비교·장단점처럼 구매 판단에 도움 되는 정보가 있어요.",
+  "briefFlow": "스마트폰·노트북·음향 등 흐름",
+  "fallbackSlug": "tech-review",
+  "adModelFallback": "",
+  "guessRules": [
+    [
+      "비교|vs|추천|best|top",
+      "비교·추천"
+    ],
+    [
+      "이어폰|에어팟|airpods|버즈|헤드폰|스피커|audio|earbuds|headphone",
+      "음향"
+    ],
+    [
+      "노트북|맥북|macbook|laptop|pc|데스크탑|gpu|cpu",
+      "노트북·PC"
+    ],
+    [
+      "아이패드|ipad|태블릿|tablet|워치|watch|갤럭시 탭",
+      "태블릿·웨어러블"
+    ],
+    [
+      "아이폰|iphone|갤럭시|galaxy|pixel|픽셀|폰|phone|스마트폰",
+      "스마트폰"
+    ]
+  ]
+}

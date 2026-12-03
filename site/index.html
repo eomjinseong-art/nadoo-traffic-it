@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>나두 신호등 · IT리뷰 — IT·스마트폰 리뷰 유튜브를 AI가 읽고 정리하는 영상 요약 매체</title>
+<meta name="description" content="스마트폰·노트북·태블릿·이어폰 리뷰 유튜브를 AI가 기사 형식으로 요약하고, 초록(볼 만함)·노랑(요약으로 충분)·빨강(건너뛰어도 됨) 신호등으로 판정해 드려요.">
+<meta name="keywords" content="IT 리뷰 요약, 스마트폰 리뷰, 갤럭시 리뷰, 아이폰 리뷰, 노트북 리뷰, 테크 리뷰, 나두">
+<meta name="google-site-verification" content="LglMaYLzS6dacAPQ5ZgZdPgzdtfLbp_1Rk5vh3WNPlM">
+<link rel="canonical" href="https://nadoo-traffic-it.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="나두 신호등 · IT리뷰">
+<meta property="og:title" content="나두 신호등 · IT리뷰">
+<meta property="og:description" content="스마트폰·노트북·태블릿·이어폰 리뷰 유튜브를 AI가 기사 형식으로 요약하고, 초록(볼 만함)·노랑(요약으로 충분)·빨강(건너뛰어도 됨) 신호등으로 판정해 드려요.">
+<meta property="og:url" content="https://nadoo-traffic-it.vercel.app/">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#f3eee6">
+<link rel="icon" href="/favicon.svg">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<nav class="net" aria-label="나두 신호등 사이트"><a href="https://nadoo-traffic-car.vercel.app/">자동차</a><a href="https://nadoo-traffic-ai.vercel.app/">AI툴</a><a href="https://nadoo-traffic-realestate.vercel.app/">부동산</a><a href="https://nadoo-traffic-coin.vercel.app/">코인</a><a href="https://nadoo-traffic-it.vercel.app/" class="on" aria-current="page">IT리뷰</a></nav>
+<header class="top">
+  <div class="signal" role="img" aria-label="신호등: 초록 볼 만함, 노랑 요약으로 충분, 빨강 건너뛰어도 됨">
+    <button class="lamp green" data-go="green" aria-label="볼 만함"><i></i></button>
+    <button class="lamp yellow" data-go="yellow" aria-label="요약으로 충분"><i></i></button>
+    <button class="lamp red" data-go="red" aria-label="건너뛰어도 됨"><i></i></button>
+  </div>
+</header>
+
+
+<nav class="tabs" aria-label="신호등 색 선택">
+  <button data-tab="green" class="t-green">초록 <em id="t-green"></em></button>
+  <button data-tab="yellow" class="t-yellow">노랑 <em id="t-yellow"></em></button>
+  <button data-tab="red" class="t-red">빨강 <em id="t-red"></em></button>
+</nav>
+
+<main class="board" id="board">
+  <section class="col" id="col-green" data-light="green"><h2><i class="dot green"></i>볼 만함</h2><div class="list"></div><button class="more">더 보기</button></section>
+  <section class="col" id="col-yellow" data-light="yellow"><h2><i class="dot yellow"></i>요약으로 충분</h2><div class="list"></div><button class="more">더 보기</button></section>
+  <section class="col" id="col-red" data-light="red"><h2><i class="dot red"></i>건너뛰어도 됨</h2><div class="list"></div><button class="more">더 보기</button></section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><b>나두 신호등 · IT리뷰</b> · 나두 — 나의 모든 일상을 AI와 함께 <span id="visits" class="visits" aria-label="방문자">👁</span></p>
+    <p>AI(Gemini)가 자막을 읽어 요약하고 신호등으로 판정해요. 자막이 없으면 영상 앞부분이나 제목·설명으로 요약해요. 판정은 참고용이에요. 영상과 썸네일의 권리는 각 채널에 있어요.</p>
+  </div>
+</footer>
+
+<dialog id="player" aria-label="영상 보기">
+  <div class="pl-head"><b id="pl-title"></b><button id="pl-close" aria-label="닫기">✕</button></div>
+  <div class="pl-frame"><iframe id="pl-iframe" title="YouTube 영상" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+  <div class="pl-body" id="pl-body"></div>
+</dialog>
+
+<script>window.__NS = "nadoo-traffic-it"; window.__HOST = "https://nadoo-traffic-it.vercel.app"; window.__HOME_ADS = [{"id":"cp-case","type":"coupang","url":"https://link.coupang.com/a/hsdzLh1vB6","title":"새 폰엔 케이스부터","copy":"리뷰 보고 샀다면 첫날 바로 씌울 케이스를 골라 두세요.","cta":"쿠팡에서 휴대폰 케이스 보기","disclosure":"이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.","source":"쿠팡 파트너스"},{"id":"cp-film","type":"coupang","url":"https://link.coupang.com/a/hsdzLh1vB6","title":"강화유리 필름","copy":"화면 흠집은 필름 한 장으로 막을 수 있어요.","cta":"쿠팡에서 보호필름 보기","disclosure":"이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.","source":"쿠팡 파트너스"},{"id":"cp-charger","type":"coupang","url":"https://link.coupang.com/a/hsdzLh1vB6","title":"고속 충전기","copy":"새 기기 고속 충전, 맞는 충전기가 있어야 제 속도가 나와요.","cta":"쿠팡에서 충전기 보기","disclosure":"이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.","source":"쿠팡 파트너스"},{"id":"cp-cable","type":"coupang","url":"https://link.coupang.com/a/hsdzLh1vB6","title":"USB-C 케이블","copy":"짧은 것·긴 것 하나씩 있으면 편해요.","cta":"쿠팡에서 케이블 보기","disclosure":"이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.","source":"쿠팡 파트너스"},{"id":"cp-battery","type":"coupang","url":"https://link.coupang.com/a/hsdzLh1vB6","title":"보조배터리","copy":"외출이 긴 날엔 가벼운 보조배터리 하나.","cta":"쿠팡에서 보조배터리 보기","disclosure":"이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.","source":"쿠팡 파트너스"},{"id":"cp-earbuds","type":"coupang","url":"https://link.coupang.com/a/hsdzLh1vB6","title":"무선 이어폰","copy":"리뷰에서 본 음질, 내 귀에 맞는지 가격부터 비교해 보세요.","cta":"쿠팡에서 무선 이어폰 보기","disclosure":"이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.","source":"쿠팡 파트너스"},{"id":"cp-watchband","type":"coupang","url":"https://link.coupang.com/a/hsdzLh1vB6","title":"스마트워치 스트랩","copy":"같은 시계도 스트랩만 바꾸면 새것 같아요.","cta":"쿠팡에서 워치 스트랩 보기","disclosure":"이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.","source":"쿠팡 파트너스"},{"id":"cp-pouch","type":"coupang","url":"https://link.coupang.com/a/hsdzLh1vB6","title":"노트북 파우치","copy":"들고 다니는 노트북은 얇은 파우치로 지켜 주세요.","cta":"쿠팡에서 노트북 파우치 보기","disclosure":"이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.","source":"쿠팡 파트너스"},{"id":"cp-stand","type":"coupang","url":"https://link.coupang.com/a/hsdzLh1vB6","title":"노트북 거치대","copy":"화면을 눈높이로 올리면 목이 한결 편해요.","cta":"쿠팡에서 노트북 거치대 보기","disclosure":"이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.","source":"쿠팡 파트너스"},{"id":"cp-wireless","type":"coupang","url":"https://link.coupang.com/a/hsdzLh1vB6","title":"무선 충전기","copy":"책상 위에 올려만 두면 충전돼요.","cta":"쿠팡에서 무선 충전기 보기","disclosure":"이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.","source":"쿠팡 파트너스"},{"id":"cp-ssd","type":"coupang","url":"https://link.coupang.com/a/hsdzLh1vB6","title":"외장 SSD","copy":"사진·영상이 많다면 빠른 외장 SSD로 백업해 두세요.","cta":"쿠팡에서 외장 SSD 보기","disclosure":"이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.","source":"쿠팡 파트너스"},{"id":"cp-mouse","type":"coupang","url":"https://link.coupang.com/a/hsdzLh1vB6","title":"블루투스 마우스","copy":"태블릿·노트북 어디든 붙는 가벼운 마우스.","cta":"쿠팡에서 마우스 보기","disclosure":"이 게시물은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.","source":"쿠팡 파트너스"}];</script>
+<script src="/app.js" defer></script>
+</body>
+</html>
